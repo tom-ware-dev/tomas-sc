@@ -10,7 +10,7 @@
 
 ###
 
-<h3 align="center">🛠Lenguajes</h3>
+<h3 align="center">Lenguajes</h3>
 
 ###
 
